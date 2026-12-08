@@ -21,5 +21,5 @@ class CirclePattern:
             print(row)
 
 
-pattern = CirclePattern(size=11, inner_radius=1.0, outer_radius=2.0)
+pattern = CirclePattern(size=41, inner_radius=16.0, outer_radius=18.5)
 pattern.generate()
