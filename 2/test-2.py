@@ -8,16 +8,12 @@ class CirclePattern:
     def generate(self):
         for y in range(self.size):
             row = ""
-
             for x in range(self.size):
-                dist = ((x - self.center) ** 2 +
-                        (y - self.center) ** 2) ** 0.5
-
+                dist = ((x - self.center) ** 2 + (y - self.center) ** 2) ** 0.5
                 if self.inner_radius < dist <= self.outer_radius:
                     row += "."
                 else:
                     row += "#"
-
             print(row)
 
 
